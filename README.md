@@ -132,9 +132,13 @@ Tests redirect history writes to temporary files; they do not edit the real hist
 
 ## Deployment
 
-`render.yaml` describes a Render API service. The frontend can be built and hosted on Vercel or another static host. Set the frontend `VITE_API_BASE_URL` to the deployed API URL ending in `/api`, and configure backend `CORS_ORIGINS` to the exact deployed frontend origin(s), comma-separated. Do not use wildcard origins with credentials. Swagger is available at `/docs` on the backend.
+Deploy both services from the Render Blueprint:
 
-The Render free service filesystem may be ephemeral. The CSV history file is therefore suitable for local/single-process demos but is not durable production storage. For persistent, multi-worker history, attach persistent storage where supported or migrate the history layer to a managed database before relying on it. The current process lock does not coordinate multiple worker processes or multiple service instances. No deployment has been performed or verified.
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/pankajbagul01/CivicPulse)
+
+The Blueprint builds the React frontend and FastAPI backend together. After Render finishes provisioning, visit [https://civicpulse-frontend.onrender.com](https://civicpulse-frontend.onrender.com); the API is at `https://civicpulse-api.onrender.com` and Swagger is available at `/docs`. The frontend API URL and backend CORS origin are configured in `render.yaml`. If Render assigns different service URLs, update `VITE_API_BASE_URL` and `CORS_ORIGINS` to match, then redeploy both services.
+
+The Render free service filesystem may be ephemeral. The CSV history file is therefore suitable for local/single-process demos but is not durable production storage. For persistent, multi-worker history, attach persistent storage where supported or migrate the history layer to a managed database before relying on it. The current process lock does not coordinate multiple worker processes or multiple service instances. The first deployment must be started using the Blueprint button above; this session cannot authorize Render or verify the resulting live site.
 
 ## Limitations and future work
 
