@@ -11,7 +11,7 @@ import {
   ResponsiveContainer, Tooltip, XAxis, YAxis
 } from "recharts";
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || "http://localhost:8000/api").replace(/\/$/, "");
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || (import.meta.env.DEV ? "http://localhost:8000/api" : "")).replace(/\/$/, "");
 
 const NAV = [
   { id: "overview", label: "Overview", icon: Home },
@@ -43,6 +43,9 @@ const SAMPLES = [
 const COLORS = ["#5476ef", "#20a67a", "#f0a44b", "#8b72dc", "#e27685", "#7a91a8"];
 
 async function api(path, options = {}) {
+  if (!API_BASE) {
+    throw new Error("Backend URL is not configured. Set VITE_API_BASE_URL to your Render API URL ending in /api, then redeploy the frontend.");
+  }
   const response = await fetch(`${API_BASE}${path}`, {
     headers: { "Content-Type": "application/json", ...(options.headers || {}) },
     ...options
@@ -150,7 +153,12 @@ export default function App() {
       setHistory(Array.isArray(value) ? value : (value.items || value.complaints || []));
     }
     const failed = results.filter(r => r.status === "rejected");
-    if (failed.length) setDashboardError("Some dashboard information could not be loaded. Check that the FastAPI backend is running and its endpoints are available.");
+    if (failed.length) {
+      const reason = failed[0].reason;
+      setDashboardError(reason instanceof Error
+        ? `Some dashboard information could not be loaded. ${reason.message}`
+        : "Some dashboard information could not be loaded. Check that the FastAPI backend is running and its endpoints are available.");
+    }
     setLoadingDashboard(false);
   };
 
