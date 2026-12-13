@@ -10,7 +10,7 @@ services:
       - key: PYTHON_VERSION
         value: 3.11.9
       - key: CORS_ORIGINS
-        value: https://civicpulse-frontend.onrender.com
+        value: https://civicpulse-frontend-0tt2.onrender.com
   - type: web
     name: civicpulse-frontend
     runtime: static
@@ -19,7 +19,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_BASE_URL
-        value: https://civicpulse-api.onrender.com/api
+        value: https://civicpulse-api-8z88.onrender.com/api
     routes:
       - type: rewrite
         source: /*
