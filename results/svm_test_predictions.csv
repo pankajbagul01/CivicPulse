@@ -1,0 +1,310 @@
+complaint_text,actual_category,predicted_category,actual_priority,predicted_priority
+Please arrange sanitation service near the residential lane because of litter around the bus stop. residents are reporting a bad smell.,Sanitation,Sanitation,Medium,Medium
+Garbage collection has been irregular in our neighborhood for the last two weeks.,Sanitation,Sanitation,Medium,Medium
+There is a low water pressure in the water supply at the apartment block. Residents are daily routines are disrupted.,Water,Water,Low,Medium
+The electricity box near the bus station has broken open and exposed cables are within reach of pedestrians.,Electricity,Electricity,High,High
+The lane number painted near our building has become difficult to read.,Road,Road,Low,Low
+We are reporting a fallen cable affecting electricity at the market area. residents are concerned about safety.,Electricity,Electricity,High,High
+The municipal water bill shows an unexplained increase despite similar household usage.,Water,Water,Medium,Medium
+A small leak is forming at the garden's water hose connector.,Water,Water,Low,Low
+Medical waste has spilled beside the clinic entrance where patients are walking.,Health,Health,High,High
+The voltage in our street fluctuates whenever the neighborhood pump starts.,Electricity,Electricity,Medium,Medium
+A suspected foodborne illness incident has left several children seriously unwell after a public meal.,Health,Health,High,High
+Please check the a leaking water pipe near the public tap; water service is daily routines are disrupted.,Water,Water,Medium,Low
+The a sparking transformer at the main street has left residents homes have no electricity.,Electricity,Electricity,High,High
+An open excavation near the hospital entrance is causing pedestrians to walk into moving traffic.,Road,Road,High,High
+The health camp poster has an incorrect venue abbreviation.,Health,Health,Low,Medium
+I would like to report an abandoned vehicle in our area. the facility is difficult to use.,Other,Other,Medium,Medium
+"Floodwater has washed away part of the road beside the school, and the remaining edge is crumbling.",Road,Road,High,High
+Please repair the a fallen traffic sign at the main road; people are taking a longer route.,Road,Road,Low,Medium
+The recycling container outside the library has a broken lid.,Sanitation,Sanitation,Low,Low
+The playground climbing frame has a broken support and is leaning toward children using it.,Other,Other,High,High
+The clock in the community hall is running several minutes slow.,Other,Other,Low,Low
+The exposed wiring at the main street has left residents appliances are switching off.,Electricity,Electricity,High,High
+Residents need help because a malfunctioning medical device at the health facility is visitors are asking for assistance.,Health,Health,Low,Low
+We are reporting an unstable power connection affecting electricity at the school road. appliances are switching off.,Electricity,Electricity,Medium,Medium
+The recycling bin near the library has a loose lid.,Sanitation,Sanitation,Low,Low
+The pipe feeding the public washroom leaks continuously and leaves the entrance wet.,Water,Water,Medium,Medium
+Please arrange sanitation service near the residential lane because of a foul smell from waste. the area is unpleasant.,Sanitation,Sanitation,Low,Medium
+Please repair the a fallen traffic sign at the school entrance; the route is difficult to use.,Road,Road,Low,Medium
+The a damaged electric pole at the apartment block has left residents appliances are switching off.,Electricity,Electricity,Medium,Medium
+Residents need help because a closed vaccination desk at the health facility is appointments are being delayed.,Health,Health,Medium,Low
+The main gate of the public hall has jammed shut while visitors are inside.,Other,Other,High,High
+Frequent voltage fluctuations are interrupting computers at the public service counter.,Electricity,Electricity,Medium,Medium
+The drain near the community center is producing a persistent foul smell.,Sanitation,Sanitation,Medium,Medium
+"The road near the market road has loose gravel, making travel the route is difficult to use.",Road,Road,Medium,Medium
+People with vaccination appointments were turned away because the public service desk opened late.,Health,Health,Medium,Medium
+There is a blocked public drain at the public park. It is causing pedestrians are avoiding the spot.,Sanitation,Sanitation,Medium,Medium
+There is a a leaking water pipe in the water supply at the market area. Residents are people are using bottled water.,Water,Water,Low,Low
+The public shelter's roof has partially collapsed and people are still waiting underneath during rainfall.,Other,Other,High,High
+The taps in the community washroom have very weak pressure during the afternoon.,Water,Water,Medium,Medium
+The reflective paint on the roadside divider has faded.,Road,Road,Low,Low
+I would like to report a broken public staircase in our area. the facility is difficult to use.,Other,Other,Low,Low
+A large swarm of mosquitoes is emerging from stagnant water beside the children's health center.,Health,Health,High,High
+"An unknown chemical spill has occurred beside the public health center, and people nearby are reporting breathing irritation.",Health,Health,High,High
+Floodwater mixed with sewage is entering ground-floor houses after the drainage system failed.,Sanitation,Sanitation,High,High
+There is a no water supply in the water supply at the public tap. Residents are daily routines are disrupted.,Water,Water,High,High
+We need assistance regarding a broken park gate near the community center. visitors are facing inconvenience.,Other,Other,Low,Low
+The public health center has run out of essential emergency supplies needed for patients currently being treated.,Health,Health,High,High
+The clinic's oxygen supply system has failed while patients needing respiratory support are being treated.,Health,Health,High,High
+Please repair the a deep pothole at the market road; people are taking a longer route.,Road,Road,High,Medium
+We are reporting a damaged electric pole affecting electricity at the apartment block. appliances are switching off.,Electricity,Electricity,Medium,Low
+The health center's appointment queue is not moving because the registration staff are absent.,Health,Health,Medium,Medium
+"The public footbridge's access ramp has broken, leaving wheelchair users unable to reach the crossing.",Other,Other,High,High
+Please help with a broken park gate at the market area. people are unsure where to report it.,Other,Other,Low,Low
+An electricity pole has cracked at its base and is tilting toward a crowded bus stop.,Electricity,Electricity,High,High
+The water supply has been irregular for the whole week and several apartment blocks receive very little.,Water,Water,Medium,Medium
+A major pipeline has burst beneath the street and is flooding several ground-floor homes.,Water,Water,High,High
+Residents need help because a malfunctioning medical device at the health facility is people are being referred elsewhere.,Health,Health,Medium,Medium
+The notice board near the community center has a loose frame that should be tightened.,Other,Other,Low,Low
+The health center at the medical camp has a shortage of basic medicines. Patients are people are being referred elsewhere.,Health,Health,Medium,Medium
+There is a blocked public drain at our neighborhood. It is causing the problem has continued for days.,Sanitation,Sanitation,Low,Medium
+A large public rubbish container is burning beside a crowded bus terminal and smoke is entering the waiting area.,Sanitation,Sanitation,High,High
+The ward office has changed its service hours but has not informed residents clearly.,Other,Other,Medium,Medium
+The speed breaker outside the community center is damaged and needs proper resurfacing.,Road,Road,Medium,Medium
+We need assistance regarding a damaged public bench near the community center. the facility is difficult to use.,Other,Other,Low,Low
+The municipal team has not repaired the leaking connection beside the local market.,Water,Water,Medium,Medium
+A small amount of dry leaves remains near the roadside after sweeping.,Sanitation,Sanitation,Low,Low
+The light in the stairwell of the municipal building is dim but still functioning.,Electricity,Electricity,Low,Low
+We need assistance regarding a missing street name board near the community center. residents are asking for assistance.,Other,Other,Medium,Medium
+The public library's feedback box is missing its slot label.,Other,Other,Low,Low
+Rainwater is collecting in the clogged drain outside the municipal office.,Sanitation,Sanitation,Medium,Medium
+The park's litter collection sign is faded.,Sanitation,Sanitation,Low,Low
+A transformer outside the residential complex is emitting smoke and residents can hear repeated electrical popping.,Electricity,Electricity,High,High
+The public dustbin near the playground is missing its identification label.,Sanitation,Sanitation,Low,Low
+The public market's bins are full by midday and vendors have started leaving bags beside them.,Sanitation,Sanitation,Medium,Medium
+Please repair the a deep pothole at the main road; people are taking a longer route.,Road,Road,High,High
+A few paving blocks near the bus shelter are uneven.,Road,Other,Low,Low
+A large slab of road has lifted near the school entrance and is forcing children to walk between moving vehicles.,Road,Road,High,High
+There is a loose gravel on the bus stop near the bus stop. It is causing people are taking a longer route.,Road,Road,Medium,Medium
+I would like to report a request for a birth certificate correction in our area. the facility is difficult to use.,Other,Other,Low,Low
+The public library has had no electricity since the afternoon and its services are disrupted.,Electricity,Electricity,Medium,Medium
+The streetlight near the pedestrian crossing switches off repeatedly after sunset.,Electricity,Electricity,Medium,Medium
+Waste management at the residential lane is affected by sewage overflowing; waste is spreading onto the road.,Sanitation,Sanitation,High,High
+The clinic's online appointment page frequently fails to show available slots.,Health,Health,Medium,Medium
+"The road near the main road has a fallen traffic sign, making travel the route is difficult to use.",Road,Road,Medium,Medium
+"The road near the bus stop has a deep pothole, making travel pedestrians are struggling to pass.",Road,Road,High,High
+A damaged retaining wall beside the public staircase is shifting and pieces are falling away.,Other,Other,High,High
+Waste management at the public park is affected by sewage overflowing; pedestrians are avoiding the spot.,Sanitation,Sanitation,High,High
+The public tap near the library drips slowly even when nobody is using it.,Water,Water,Low,Low
+The lettering on the public water tank is peeling and difficult to read.,Water,Water,Low,Low
+Water pressure is inconsistent in the buildings at the end of the supply line.,Water,Water,Medium,Medium
+The main valve has failed and water is flooding homes on the lower side of the street.,Water,Water,High,High
+The health center at the medical camp has a closed vaccination desk. Patients are people are being referred elsewhere.,Health,Health,Medium,Medium
+Our area has dirty tap water affecting the water supply. residents are waiting for supply.,Water,Water,Medium,Medium
+"The road near the bus stop has a deep pothole, making travel people are taking a longer route.",Road,Road,High,High
+"The tanker distribution point has been moved, but residents have not received the new location.",Water,Water,Medium,Medium
+Water from the public distribution line is reportedly contaminated and residents have been advised not to drink it.,Water,Water,High,High
+The painted pedestrian crossing outside the school has almost disappeared.,Road,Road,Low,Medium
+The vaccination camp banner outside the ward office has faded and is hard to read.,Health,Road,Low,Low
+Dry leaves have collected around the benches in the neighborhood garden.,Sanitation,Sanitation,Low,Low
+The a sparking transformer at the main street has left residents the street is dark at night.,Electricity,Electricity,High,High
+The electricity office has not updated the holiday hours on its entrance notice.,Electricity,Electricity,Low,Medium
+The health center's reception desk needs a clearer queue sign.,Health,Health,Low,Low
+The pavement near the public hospital is uneven and difficult for people with mobility problems.,Road,Road,Medium,Medium
+Waste management at the public park is affected by a dirty public toilet; waste is spreading onto the road.,Sanitation,Sanitation,Low,Medium
+The public toilet sewer has backed up into the busy bus terminal waiting area.,Sanitation,Sanitation,High,Medium
+Garbage bags are being left beside the community bins because they fill up too early.,Sanitation,Sanitation,Medium,Medium
+There is a loose gravel on the market road near the school entrance. It is causing the route is difficult to use.,Road,Road,Medium,Medium
+Please help with a damaged public bench at the market area. residents are asking for assistance.,Other,Other,Low,Low
+The nameplate on the lane beside the temple is missing one letter.,Road,Road,Low,Low
+Please repair the loose gravel at the bus stop; the route is difficult to use.,Road,Road,Low,Medium
+A deep sinkhole has opened in the road near the bus depot and vehicles are swerving into traffic.,Road,Road,High,High
+"The road near the market road has a damaged speed breaker, making travel pedestrians are struggling to pass.",Road,Road,Low,Low
+The public office has been closed unexpectedly and residents cannot submit their scheduled applications.,Other,Other,Medium,Medium
+A fire has started near the neighborhood transformer following an electrical fault.,Electricity,Electricity,High,High
+There is a dirty tap water in the water supply at the west side. Residents are the street is getting wet.,Water,Water,Medium,Medium
+There is a no water supply in the water supply at the market area. Residents are residents are waiting for supply.,Water,Water,High,High
+Waste management at the residential lane is affected by litter around the bus stop; waste is spreading onto the road.,Sanitation,Sanitation,Medium,Medium
+The community clinic has not displayed the updated schedule for its visiting doctor.,Health,Health,Medium,Medium
+The public clinic has postponed routine consultations because its registration system is unavailable.,Health,Health,Medium,Medium
+A few dry branches and leaves remain beside the roadside after routine cleaning.,Sanitation,Sanitation,Low,Low
+The cover of the outdoor water valve box is loose.,Water,Water,Low,Low
+Streetlights along the route to the bus depot have not worked for three nights.,Electricity,Electricity,Medium,Medium
+Please fix the a power outage near the school road; power is residents are concerned about safety.,Electricity,Electricity,High,High
+We are reporting a sparking transformer affecting electricity at our neighborhood. the street is dark at night.,Electricity,Electricity,High,High
+The handle on the public tap near the playground is loose.,Water,Water,Low,Low
+There is sewage overflowing at the public park. It is causing the problem has continued for days.,Sanitation,Sanitation,High,High
+A bench outside the municipal office has a loose wooden slat.,Other,Other,Low,Low
+A heavy ceiling fan has come loose in the public classroom and is hanging above occupied desks.,Other,Other,High,High
+The waste collection team has missed several scheduled pickups and rubbish is overflowing from the bins.,Sanitation,Sanitation,Medium,Medium
+The public toilet near the bus stand has no running water and has become difficult to use.,Sanitation,Sanitation,Medium,Medium
+The lift in the municipal office is out of service because of an electrical fault.,Electricity,Electricity,Medium,Medium
+A fallen tree has blocked the entrance to the public library and emergency access route.,Other,Road,High,High
+We are reporting a fallen cable affecting electricity at the apartment block. homes have no electricity.,Electricity,Electricity,High,High
+Dead animals have been left uncollected beside the busy vegetable market.,Sanitation,Sanitation,High,Medium
+A retaining wall beside the road has collapsed and stones are falling onto the carriageway.,Road,Road,High,High
+Please fix the a damaged electric pole near the apartment block; power is shops cannot operate normally.,Electricity,Electricity,Low,Low
+"A section of the main road has sunk overnight, leaving a sudden drop that motorcyclists cannot see in the dark.",Road,Road,High,High
+Please fix the a fallen cable near the apartment block; power is homes have no electricity.,Electricity,Electricity,High,High
+There is a water overflowing from a valve in the water supply at the apartment block. Residents are daily routines are disrupted.,Water,Water,Low,Low
+We need assistance regarding a damaged community notice board near our neighborhood. visitors are facing inconvenience.,Other,Other,Low,Low
+A large signboard is hanging loose above the entrance to the municipal building.,Other,Other,High,High
+Residents report a sudden cluster of serious illness after a suspected contamination incident at a public meal program.,Health,Health,High,High
+There is a loose gravel on the main road near the market road. It is causing pedestrians are struggling to pass.,Road,Road,Medium,Medium
+A large section of the playground climbing frame has broken and children can reach exposed sharp parts.,Other,Other,High,High
+The electricity office has not addressed repeated reports of intermittent supply in our block.,Electricity,Electricity,Medium,Medium
+Water is gushing from a broken valve beside the hospital and the supply to the building has stopped.,Water,Water,High,High
+Please help with a noisy construction site at the market area. the facility is difficult to use.,Other,Other,Medium,Medium
+The a power outage at the apartment block has left residents residents are concerned about safety.,Electricity,Electricity,High,High
+A damaged cable is hanging into a roadside puddle near the entrance to the primary school.,Electricity,Electricity,High,High
+The information board at the ward office still displays last year's event dates.,Other,Other,Low,Low
+Construction equipment has blocked half the residential street and vehicles are struggling to pass.,Road,Road,Medium,Medium
+The hand sanitizer dispenser in the waiting room is empty.,Health,Health,Low,Low
+Please check the dirty tap water near the public tap; water service is the street is getting wet.,Water,Water,Medium,Medium
+The ward office changed its service hours but has not clearly informed residents.,Other,Other,Medium,Medium
+"Floodwater has washed away the road surface near the river crossing, leaving vehicles with no safe passage.",Road,Road,High,High
+The only functioning emergency treatment room at the community clinic has lost its water supply.,Health,Health,High,High
+A deep depression has formed in the middle of the road and a loaded bus nearly tipped while crossing it.,Road,Road,High,High
+The community hall's visitor register needs a replacement pen.,Other,Health,Low,Low
+The waste collection crew leaves some bags behind when servicing our lane.,Sanitation,Sanitation,Medium,Medium
+Please fix the a damaged electric pole near the main street; power is shops cannot operate normally.,Electricity,Electricity,Low,Low
+The community center's event calendar has not been updated after several schedule changes.,Other,Other,Medium,Medium
+A notice about the weekly health camp has faded and is difficult to read.,Health,Health,Low,Low
+The health center at the community hospital has a shortage of basic medicines. Patients are treatment is taking longer.,Health,Health,Medium,Medium
+A few wrappers have been left near the entrance to the community garden.,Sanitation,Sanitation,Low,Low
+There is a a broken road surface on the bus stop near our neighborhood. It is causing vehicles are slowing down.,Road,Road,Medium,Medium
+Please fix the a broken streetlight near the apartment block; power is shops cannot operate normally.,Electricity,Electricity,Low,Low
+Waste management at the residential lane is affected by a dirty public toilet; residents are reporting a bad smell.,Sanitation,Sanitation,Medium,Medium
+A fallen power line is blocking the only entrance to a residential lane.,Electricity,Electricity,High,High
+The drain outside the community hall remains blocked and rainwater collects around the entrance.,Sanitation,Sanitation,Medium,Medium
+We are reporting frequent voltage fluctuations affecting electricity at the main street. the street is dark at night.,Electricity,Electricity,Low,Medium
+The an unstable power connection at the market area has left residents appliances are switching off.,Electricity,Electricity,Low,Low
+We are reporting a broken streetlight affecting electricity at the apartment block. appliances are switching off.,Electricity,Electricity,Low,Low
+A directional sign to the public garden is slightly rotated away from the main road.,Other,Road,Low,Low
+There is a loose gravel on the market road near the school entrance. It is causing traffic is backing up.,Road,Road,Medium,Medium
+The public park's drinking fountain has been out of service for several days.,Other,Water,Medium,Medium
+Patients are waiting for hours because only one consultation counter is operating today.,Health,Health,Medium,Medium
+The electricity supply has failed repeatedly in our neighborhood since yesterday evening.,Electricity,Electricity,Medium,Medium
+A waste collection vehicle has overturned and spilled a large load across the main road.,Sanitation,Sanitation,High,High
+We are reporting a power outage affecting electricity at the market area. appliances are switching off.,Electricity,Electricity,High,High
+The an unstable power connection at our neighborhood has left residents the street is dark at night.,Electricity,Electricity,Medium,Medium
+An ambulance cannot enter the health center because a fallen structure blocks the emergency access route.,Health,Health,High,High
+The painted markings on the public water tank have faded.,Water,Water,Low,Low
+Please check the a broken public tap near the apartment block; water service is families cannot store enough water.,Water,Water,Low,Medium
+A damaged cover over an open maintenance shaft in the public park has left a deep hole accessible to visitors.,Other,Other,High,High
+Our area has water overflowing from a valve affecting the water supply. daily routines are disrupted.,Water,Water,Medium,Medium
+Please help with a broken park gate at the municipal office. residents are asking for assistance.,Other,Other,Low,Low
+We are reporting a power outage affecting electricity at the school road. the street is dark at night.,Electricity,Electricity,High,High
+Leaves and small pieces of paper have gathered around the neighborhood notice board.,Sanitation,Other,Low,Low
+Residents need help because unclean treatment rooms at the health facility is visitors are asking for assistance.,Health,Health,Medium,Medium
+Please check the water overflowing from a valve near the public tap; water service is residents are waiting for supply.,Water,Water,Medium,Low
+Please arrange sanitation service near the residential lane because of litter around the bus stop. waste is spreading onto the road.,Sanitation,Sanitation,Low,Medium
+"The road near the main road has loose gravel, making travel traffic is backing up.",Road,Road,Low,Low
+We are reporting an unstable power connection affecting electricity at the school road. the street is dark at night.,Electricity,Electricity,Medium,Medium
+The public clinic's oxygen cylinder supply is empty while patients are waiting for respiratory support.,Health,Health,High,High
+A small leak continues from the public washbasin after the tap is closed.,Water,Water,Low,Low
+The handwashing station outside the dispensary has an empty soap container.,Health,Health,Low,High
+Please check the an irregular water schedule near the west side; water service is people are using bottled water.,Water,Water,Low,Medium
+There is a dirty tap water in the water supply at the apartment block. Residents are people are using bottled water.,Water,Water,Low,Low
+The ward office has not provided a clear response to a request for a duplicate property document.,Other,Other,Medium,Medium
+Please help with a request for a birth certificate correction at our neighborhood. people are unsure where to report it.,Other,Other,Low,Low
+People with scheduled vaccination appointments were asked to return because the service counter opened late.,Health,Health,Medium,Medium
+An open water reservoir has a damaged boundary fence and children are entering the area.,Water,Water,High,High
+"Our lane receives water only briefly, and the announced supply schedule is not being followed.",Water,Water,Medium,Medium
+The meter reading on our latest bill is much higher than the reading shown on the meter.,Electricity,Electricity,Medium,Medium
+Water is collecting around a broken street valve and making the footpath slippery.,Water,Road,Medium,Medium
+A heavy signboard outside the municipal office has come loose and is swinging above pedestrians.,Other,Other,High,High
+A lamp in the neighborhood lane is noticeably dimmer than the others.,Electricity,Electricity,Low,Low
+The waste collection vehicle regularly skips the last two buildings on our street.,Sanitation,Sanitation,Medium,Medium
+Loose wiring in the community hall causes the lights to flicker whenever the fans are switched on.,Electricity,Electricity,Medium,Medium
+The health awareness leaflet at reception contains an outdated contact number.,Health,Health,Low,Low
+"Vehicles are parking on both sides of the narrow market road, making it difficult for buses to pass.",Road,Road,Medium,Medium
+Several patients have developed severe symptoms after receiving medicine from a public dispensary with a suspected storage problem.,Health,Health,High,High
+Please help with a missing street name board at the market area. visitors are facing inconvenience.,Other,Other,Medium,Medium
+Patients are waiting several hours because the clinic's token system is not working.,Health,Health,Medium,Medium
+The drinking-water tap at the playground takes several attempts to close completely.,Water,Water,Low,Low
+The streetlight outside the bus depot switches off intermittently after sunset.,Electricity,Electricity,Medium,Medium
+A deep hole has opened in the road outside the school and a cyclist fell while trying to avoid it.,Road,Road,High,High
+Patients are waiting outside the clinic because its emergency entrance is blocked by overflowing waste.,Health,Health,High,High
+Residents need help because a closed vaccination desk at the health facility is treatment is taking longer.,Health,Health,Medium,Medium
+An open drain is overflowing with sewage beside occupied homes and foul water is entering their kitchens.,Sanitation,Sanitation,High,High
+Please arrange sanitation service near our neighborhood because of sewage overflowing. the area is unpleasant.,Sanitation,Sanitation,High,High
+The public garden's seating area map is slightly outdated.,Other,Other,Low,Low
+The road near the post office has several uneven patches that make cycling uncomfortable.,Road,Road,Medium,Medium
+Drain water mixed with household waste is backing up into ground-floor homes.,Sanitation,Sanitation,High,High
+The public shelter's only exit is jammed while a large crowd is waiting inside.,Other,Other,High,High
+The public toilet's signboard is faded and visitors struggle to locate it.,Sanitation,Sanitation,Low,Low
+Street sweeping is inconsistent along the road beside the municipal garden.,Sanitation,Road,Medium,Medium
+Several patients have developed severe symptoms after using medicine from a public dispensary with suspected contamination.,Health,Health,High,High
+Tap water in our neighborhood has a strong chemical smell and residents have already used it for cooking.,Water,Water,High,High
+A large section of the public playground fence has collapsed onto the walkway.,Other,Other,High,High
+An exposed live cable is submerged in rainwater beside the public bus shelter.,Electricity,Electricity,High,High
+Our shop's electricity meter is showing a reading even when the display should be idle.,Electricity,Electricity,Medium,Low
+Smoke is filling the public building's meter room after an electrical panel began overheating.,Electricity,Electricity,High,High
+Patients at the health center are being treated in a room where the ceiling has partially collapsed.,Health,Health,High,High
+The public clinic's token display is showing numbers that are difficult to read.,Health,Health,Low,Low
+A suspected contaminated food outbreak has affected multiple visitors to the public meal center.,Health,Health,High,High
+A sewage pumping failure has caused wastewater to back up into several houses.,Sanitation,Sanitation,High,High
+Burning waste is sending dense smoke into nearby homes and the public school courtyard.,Sanitation,Sanitation,High,High
+A large pile of rotting waste is blocking the entrance to the only public toilet in the area.,Sanitation,Sanitation,High,High
+"A storm drain beside the main road is blocked, so water remains on the surface after rain.",Road,Road,Medium,Medium
+The public water tanker has not arrived according to the announced schedule this week.,Water,Water,Medium,Medium
+A loose cover on the outdoor meter cabinet needs to be fastened.,Electricity,Electricity,Low,Low
+The curb beside the public garden has a small chipped section.,Road,Road,Low,Low
+Please arrange sanitation service near the market area because of a blocked public drain. the area is unpleasant.,Sanitation,Sanitation,Medium,Medium
+The road sign pointing toward the ward office is dirty and difficult to read.,Road,Road,Low,Low
+The footpath outside the post office is uneven and difficult for people using wheelchairs.,Road,Road,Medium,Low
+Flames are visible inside the public building's electrical distribution cabinet.,Electricity,Electricity,High,High
+Please repair the a fallen traffic sign at the school entrance; people are taking a longer route.,Road,Road,Medium,Medium
+The distribution pole has broken and its wires are hanging over a busy pedestrian crossing.,Electricity,Electricity,High,High
+"Medical waste bags have split open outside the clinic, leaving used materials exposed on the pavement.",Health,Sanitation,High,High
+Please arrange sanitation service near the bus stop because of a blocked public drain. the area is unpleasant.,Sanitation,Sanitation,Medium,Medium
+Patients are being asked to return because the clinic's registration system is frequently unavailable.,Health,Health,Medium,Medium
+There is a no water supply in the water supply at the apartment block. Residents are residents are waiting for supply.,Water,Water,High,High
+The public clinic's vaccine refrigerator has stopped cooling and stored doses may no longer be safe.,Health,Health,High,High
+The switch in the community hall lobby is loose.,Electricity,Other,Low,Low
+Please arrange sanitation service near the bus stop because of a missed waste collection. waste is spreading onto the road.,Sanitation,Sanitation,Low,Medium
+Several patients are struggling to breathe because the clinic's backup oxygen system has failed.,Health,Health,High,High
+The public water cooler has been out of order since the weekend.,Water,Water,Medium,High
+We need assistance regarding a broken park gate near our neighborhood. the issue has remained unresolved.,Other,Other,Low,Low
+There is a a broken public tap in the water supply at our neighborhood. Residents are waiting for supply.,Water,Water,Medium,Medium
+There is a fallen traffic sign on the main road near the market road. It is causing the route is difficult to use.,Road,Road,Medium,Medium
+Overflowing bins near the bus stand are making the waiting area unpleasant.,Sanitation,Sanitation,Medium,Medium
+The public clinic's vaccine refrigerator has stopped cooling and staff have reported that stored doses may be affected.,Health,Health,High,High
+The public library's direction sign is missing from the entrance corridor.,Other,Other,Low,Low
+The clinic's registration queue has become unusually long after its online appointment system stopped working.,Health,Health,Medium,Medium
+The health center at the community hospital has a broken examination bed. Patients are appointments are being delayed.,Health,Health,Medium,Medium
+Several taps in the community washroom have no running water during normal opening hours.,Water,Water,Medium,Medium
+"The road near the market road has a blocked street, making travel the route is difficult to use.",Road,Road,Low,Medium
+The community hall has cancelled its scheduled meeting because the room is unavailable.,Other,Other,Medium,Medium
+"A large section of the bridge approach has collapsed, leaving only a narrow strip for vehicles to pass.",Road,Road,High,High
+The road outside our housing society has several deep potholes that make daily travel uncomfortable.,Road,Road,Medium,Medium
+We need assistance regarding a damaged public bench near the public park. visitors are facing inconvenience.,Other,Other,Low,Low
+The public playground's climbing structure has a broken support and is leaning toward children.,Other,Other,High,High
+"A heavy vehicle has damaged the roadside barrier, leaving a sharp metal section protruding into the lane.",Road,Road,High,High
+Rotting waste has accumulated around a public water point and is attracting insects and rodents.,Sanitation,Sanitation,High,High
+"The road near the main road has a fallen traffic sign, making travel pedestrians are struggling to pass.",Road,Road,Low,Medium
+The public library catalogue has an outdated description for one of its reading rooms.,Other,Other,Low,Low
+"The public drinking-water supply has become cloudy and oily, and residents are using it for cooking.",Water,Water,High,High
+A streetlight cover has become cloudy and reduces the brightness slightly.,Electricity,Electricity,Low,Low
+The footpath tiles near the park entrance are loose but the walkway remains usable.,Road,Road,Low,Low
+Please repair the a damaged speed breaker at the main road; traffic is backing up.,Road,Road,Medium,Medium
+The meter cabinet label has peeled away from the door.,Electricity,Electricity,Low,Low
+An open sewer has overflowed into the school entrance and contaminated the area where children walk.,Sanitation,Sanitation,High,High
+Please check the a leaking water pipe near the west side; water service is people are using bottled water.,Water,Water,Medium,Low
+The public office is processing applications slowly because one of its service counters is closed.,Other,Other,Medium,Medium
+The lane divider paint has faded near the neighborhood crossing.,Road,Road,Low,Low
+Please arrange sanitation service near our neighborhood because of litter around the bus stop. waste is spreading onto the road.,Sanitation,Sanitation,Low,Medium
+Smoke is coming from the electricity meter room of the public hostel and the corridor has been cleared.,Electricity,Electricity,High,High
+Patients are reporting severe irritation after a strong chemical smell spread from the waste area beside the health center.,Health,Health,High,High
+There is a a damaged speed breaker on our neighborhood near the main road. It is causing pedestrians are struggling to pass.,Road,Road,Medium,Medium
+The street sweeping team has not visited our lane for several days.,Sanitation,Sanitation,Medium,Medium
+The public tap near the reading room drips after being closed.,Water,Water,Low,Low
+Water is pouring from a broken overhead tank onto the electrical equipment room below.,Water,Water,High,High
+A directional sign inside the public library is faded and needs fresh lettering.,Other,Other,Low,Low
+A tap at the community water point is difficult to turn off completely.,Water,Water,Low,Low
+Water from a broken main pipe is flooding several houses and residents cannot shut off the supply.,Water,Water,High,High
+The lane outside the post office has developed a series of potholes that slow down two-wheelers.,Road,Road,Medium,Low
+A few disposable plates have been left beside the park's picnic tables.,Sanitation,Sanitation,Low,Low
+Residents cannot get clear information about the documents required for a local permit.,Other,Health,Medium,Medium
+The public toilet has remained closed because the drainage blockage has not been cleared.,Sanitation,Sanitation,Medium,Medium
+A distribution pole has broken at its base and is being held up only by overhead cables.,Electricity,Electricity,High,High
+Please help with an abandoned vehicle at the public park. the facility is difficult to use.,Other,Other,Medium,Medium
+Please address a broken examination bed at the clinic near the local health center; patients are waiting for care.,Health,Health,Medium,Medium
+The streetlights on the road to the bus stop are not turning on after sunset.,Electricity,Electricity,Medium,Medium
+The clinic's visiting-hours poster is faded and hard to read.,Health,Health,Low,Low
+There is a a blocked street on the bus stop near our neighborhood. It is causing the route is difficult to use.,Road,Road,Medium,Medium
+Please repair the a deep pothole at the main road; vehicles are slowing down.,Road,Road,High,High
+The traffic lights at the crowded market crossing are showing conflicting signals and vehicles are entering from all sides.,Road,Road,High,High
+Our area has no water supply affecting the water supply. daily routines are disrupted.,Water,Water,High,High

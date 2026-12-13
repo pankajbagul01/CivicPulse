@@ -1,0 +1,5 @@
+# Combined requirements for the API and preserved legacy Streamlit application.
+-r backend/requirements.txt
+streamlit>=1.30.0
+matplotlib>=3.7.0
+seaborn>=0.13.0

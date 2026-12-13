@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+frontend/.env.local
+
+# Local runtime data and temporary files
+results/prediction_history.csv
+*.tmp
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

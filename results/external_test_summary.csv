@@ -1,0 +1,3 @@
+task,model,accuracy,macro_f1,test_samples
+Category,Final SVM,1.0,1.0,18
+Priority,Final SVM,1.0,1.0,18

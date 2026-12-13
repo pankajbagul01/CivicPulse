@@ -1,0 +1,7 @@
+Task,Model,Accuracy,Macro F1,Evaluation,Training Records,Testing Records
+Category,SVM,0.9611650485436893,0.9609423676012461,Held-out original complaints,4685,309
+Category,Logistic Regression,0.948220064724919,0.9487827050029018,Held-out original complaints,4685,309
+Category,Naive Bayes,0.948220064724919,0.9484343255776088,Held-out original complaints,4685,309
+Priority,SVM,0.8996763754045307,0.8986495797161361,Held-out original complaints,4685,309
+Priority,Logistic Regression,0.8252427184466019,0.8279195172633131,Held-out original complaints,4685,309
+Priority,Naive Bayes,0.7766990291262136,0.7807806472546357,Held-out original complaints,4685,309

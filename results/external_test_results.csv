@@ -1,0 +1,19 @@
+complaint_text,category,priority,predicted_category,predicted_priority,category_correct,priority_correct
+"A section of the road has collapsed beside the bridge, leaving a deep drop where vehicles pass.",Road,High,Road,High,True,True
+Pedestrians have to walk around construction materials blocking the footpath near the library.,Road,Medium,Road,Medium,True,True
+The lane marking outside our housing society has faded and should be repainted.,Road,Low,Road,Low,True,True
+"Several households have reported a chemical smell in their drinking water, and people have already consumed it.",Water,High,Water,High,True,True
+A leaking pipe has kept the pavement wet for days and is wasting water near the market.,Water,Medium,Water,Medium,True,True
+The handle on the public drinking-water tap is loose and needs a routine repair.,Water,Low,Water,Low,True,True
+"A fallen cable is sparking beside the school gate, where children walk every morning.",Electricity,High,Electricity,High,True,True
+"Power has been unavailable across several shops since early afternoon, interrupting their work.",Electricity,Medium,Electricity,Medium,True,True
+The light inside the public notice board shelter is not working and should be checked.,Electricity,Low,Electricity,Low,True,True
+The clinic's oxygen supply equipment has stopped working while patients requiring oxygen are being treated.,Health,High,Health,High,True,True
+People arriving for vaccination appointments are being turned away because the service desk is closed today.,Health,Medium,Health,Medium,True,True
+The waiting room at the public clinic needs a replacement notice showing the updated visiting hours.,Health,Low,Health,Low,True,True
+"Sewage is flowing into ground-floor homes, and families are unable to use their rooms safely.",Sanitation,High,Sanitation,High,True,True
+"The waste collection truck has missed our street several times this week, leaving bins full.",Sanitation,Medium,Sanitation,Medium,True,True
+A few wrappers and paper cups have been left near the park entrance after the weekend.,Sanitation,Low,Sanitation,Low,True,True
+A large section of the public playground's climbing frame has broken and children can reach sharp edges.,Other,High,Other,High,True,True
+Night-time construction noise from a nearby municipal project is disturbing residents' sleep.,Other,Medium,Other,Medium,True,True
+The public office information board still displays last year's application dates and needs updating.,Other,Low,Other,Low,True,True
